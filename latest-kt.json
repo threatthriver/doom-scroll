@@ -1,21 +1,21 @@
 {
-  "versionCode": 28,
-  "versionName": "0.11.3",
-  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.3/SenderWire-0.11.3.apk",
-  "notes": "SenderWire 0.11.3\nClips redesigned like Reels: like, share, sound and more on the side, double-tap to like, hold to pause, drag to skip. Chats: a WhatsApp-style emoji keyboard, a photo editor before sending (crop, draw, text, emoji), new wallpapers from the web, and older photos open much faster. Comments and Aura use the same message box as chats. Entries can have up to 10 photos and open in a cinematic reader. Stories with Instagram-style rings, camera or gallery, and the photo editor. A new share sheet sends entries and clips straight to your chats. Fixed a crash when opening followers or following.",
+  "versionCode": 29,
+  "versionName": "0.11.4",
+  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.4/SenderWire-0.11.4.apk",
+  "notes": "SenderWire 0.11.4\nClips now learn what you like: topics, hashtags and channels from what you watch, replay, like and share, with variety so it never gets stuck on one thing. Swiping is faster (the next clip is ready before you get there), clips play in 1080p, and Clips opens instantly. Share a clip to a chat and it arrives as a card that plays right inside SenderWire. Writing moved to a floating button, like X.",
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-11-28T20:21:50Z",
-  "sha256": "00f0b5315870516499ed2a6e06cc0f82975d78ba96b84d4d9e4a17fff964f159",
+  "publishedAt": "2026-11-29T05:46:26Z",
+  "sha256": "2c1b46376f7a4232b641978e9429e6609e403d9fa071a61a6dbe6ed95a50cdac",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.3/SenderWire-0.11.3-arm64-v8a.apk",
-      "sha256": "049bbdd1f7fdcb9ed0336b40f26bb3e324da907a168e7620a9ada3ac7dbed0f3",
-      "sizeBytes": 18636872
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.4/SenderWire-0.11.4-arm64-v8a.apk",
+      "sha256": "9a0e2870db0db4f32e1483bc9a0d88095f2291ecc8343e17f6f6af665db04742",
+      "sizeBytes": 18653256
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.3/SenderWire-0.11.3-armeabi-v7a.apk",
-      "sha256": "7254e281425249a44f4b74a1912cd878644471a425f05a6fda654be1944763a5",
-      "sizeBytes": 13669852
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.4/SenderWire-0.11.4-armeabi-v7a.apk",
+      "sha256": "4bf3bc205b98421150bd0de1f2d9b3e8886cd73779e9550858f16ead827d893b",
+      "sizeBytes": 13686236
     }
   }
 }
