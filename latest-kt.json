@@ -1,20 +1,20 @@
 {
-  "versionCode": 31,
-  "versionName": "0.11.6",
-  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.6/SenderWire-0.11.6.apk",
-  "notes": "SenderWire 0.11.6\nIncoming calls now fill the screen when your phone is locked, like a normal phone call. Before, a locked phone could ring with nothing on screen while SenderWire was running in the background. On Android 14 and newer, SenderWire asks once for permission to show calls on the lock screen if your phone has it turned off.",
+  "versionCode": 32,
+  "versionName": "0.11.7",
+  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.7/SenderWire-0.11.7.apk",
+  "notes": "SenderWire 0.11.7\nKeep an entry just for you: turn on \"Only me\" while writing and nobody else can see, open or share it. Your liked clips now have their own page (the heart at the top of Clips). Photos, videos, stories and the photo editor now fit the screen properly on every phone.",
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-11-29T11:16:01Z",
-  "sha256": "7d6d66400d1776af95e80c7ec4f88e920df86df310eb291041d387217770abe6",
+  "publishedAt": "2026-11-29T11:59:58Z",
+  "sha256": "0153a94f274e55ee883f11db13e0d73af3478a21bf416102b5ad82891fb21b4c",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.6/SenderWire-0.11.6-arm64-v8a.apk",
-      "sha256": "4f2e566ed953d7d8596eee66ab709d553cc774ef94c85333920bdb9f96a1c002",
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.7/SenderWire-0.11.7-arm64-v8a.apk",
+      "sha256": "01fa8afb95bf31d85e67e409141d8b2a6791d8fe8d26101df6e2540fb1c25fb3",
       "sizeBytes": 18653272
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.6/SenderWire-0.11.6-armeabi-v7a.apk",
-      "sha256": "5bd718afcc53a2bda831b4c97bec089c8a5472ebbe0cb73242b8998a61fdef7e",
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.7/SenderWire-0.11.7-armeabi-v7a.apk",
+      "sha256": "880d622a44ea28f94b4d86b5f295f84cc1d0af4e3778e50ef8070cc7a4b649d4",
       "sizeBytes": 13686252
     }
   }
