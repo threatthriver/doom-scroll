@@ -1,21 +1,21 @@
 {
-  "versionCode": 35,
-  "versionName": "0.12.1",
-  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.1/SenderWire-0.12.1.apk",
-  "notes": "SenderWire 0.12.1\n\nChats\n- Deleting a message for everyone now asks first.\n- Failed sends, edits and uploads explain what happened in plain words (for example \"No connection. Check your internet and try again.\") instead of showing technical text.\n- Tap a reaction under a message to add or remove yours; your own reaction is highlighted.\n- You can send a text while a photo or video is still uploading.\n- A character counter appears near the 2,000-character limit, so a long paste is no longer cut without a warning.\n- \"Mark as read\" on unread chats, and a quieter unread count on muted chats.\n- A \"New message\" button when you have no chats yet.\n- Editing an older message no longer shows \"typing\u2026\" to the other person.\n- TalkBack: each chat reads as one item with Pin, Mute and Mark as read actions, messages announce \"Message options\", the message box has a label, and the header buttons are larger.",
+  "versionCode": 36,
+  "versionName": "0.12.2",
+  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.2/SenderWire-0.12.2.apk",
+  "notes": "SenderWire 0.12.2\n\nChats\n- Wallpaper for both of you: pick a design and choose \"For me and {Name}\" (or \"everyone\" in a group) so the other person sees it too, or keep it to yourself in this chat or in all your chats. Photos stay on your phone. You see a note when the other person changes it.\n- Sending a message is smoother: the screen no longer jumps or flickers when a message goes out.\n\nUpdates\n- A notification tells you when a new version is ready. Tap it to update. Turn it off in Settings > Notifications > App updates.",
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-12-01T18:33:07Z",
-  "sha256": "e90496fe1324e7454a660f126cc80c01ff8e772a2711f65550ba7d46d989cf03",
+  "publishedAt": "2026-12-01T19:35:23Z",
+  "sha256": "44991259ed3817749c3fbda09bce6d6082e0353fe0029553b47f20aeebc8dadd",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.1/SenderWire-0.12.1-arm64-v8a.apk",
-      "sha256": "803026a613d946f3e0154d00f95d359904337fc0d0aeb7f3a16fd599ef04f956",
-      "sizeBytes": 16900240
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.2/SenderWire-0.12.2-arm64-v8a.apk",
+      "sha256": "493b28ac644e287cf30ce4c66755289bdff72d61a84e74bf2f05c0863d535925",
+      "sizeBytes": 16988775
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.1/SenderWire-0.12.1-armeabi-v7a.apk",
-      "sha256": "dd0e1b99f0bd48b3b339437949b9875143234a5650532ebf27f7ee905f12d704",
-      "sizeBytes": 11933220
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.2/SenderWire-0.12.2-armeabi-v7a.apk",
+      "sha256": "598f503558ae747e4f2feef8f455880f8b143a1fb9ed205c3b32da16e358145a",
+      "sizeBytes": 12021755
     }
   }
 }
