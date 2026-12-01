@@ -1,21 +1,21 @@
 {
-  "versionCode": 34,
-  "versionName": "0.12.0",
-  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.0/SenderWire-0.12.0.apk",
-  "notes": "SenderWire 0.12.0\n\nPeople\n- Mute someone from their profile menu: their entries leave your feeds, they are not told, and you can undo it in Settings > Privacy and safety > Muted accounts.\n- Followers and following lists show who already follows you (\"Follows you\"), and on your own followers list you can remove a follower.\n- \"People you may know\" on Explore: people your follows also follow, with a dismiss button.\n\nWriting and privacy\n- Open to the web: a per-entry switch in the writing screen that lets search engines and AI assistants read that one entry. It is off for every new entry and never available for Only me entries.\n- Settings > Writing and reading: start new entries as Only me, choose the reading text size, and clear unsent drafts from this phone.\n\nAura\n- Copy an answer or ask it again, animated typing dots, journal-style starter ideas and a model picker that explains Lite and Pro.\n- If Aura can't answer, your question now comes back into the box instead of a made-up error reply being saved into the chat.\n- \"Clear\" is now \"New chat\" and asks first.\n\nFixes\n- Initials no longer cut an emoji in half.",
+  "versionCode": 35,
+  "versionName": "0.12.1",
+  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.1/SenderWire-0.12.1.apk",
+  "notes": "SenderWire 0.12.1\n\nChats\n- Deleting a message for everyone now asks first.\n- Failed sends, edits and uploads explain what happened in plain words (for example \"No connection. Check your internet and try again.\") instead of showing technical text.\n- Tap a reaction under a message to add or remove yours; your own reaction is highlighted.\n- You can send a text while a photo or video is still uploading.\n- A character counter appears near the 2,000-character limit, so a long paste is no longer cut without a warning.\n- \"Mark as read\" on unread chats, and a quieter unread count on muted chats.\n- A \"New message\" button when you have no chats yet.\n- Editing an older message no longer shows \"typing\u2026\" to the other person.\n- TalkBack: each chat reads as one item with Pin, Mute and Mark as read actions, messages announce \"Message options\", the message box has a label, and the header buttons are larger.",
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-12-01T14:11:32Z",
-  "sha256": "506046432e157ba628f965284831b1fb47e5b939d4e70f6860a7aa30ee394c0d",
+  "publishedAt": "2026-12-01T18:33:07Z",
+  "sha256": "e90496fe1324e7454a660f126cc80c01ff8e772a2711f65550ba7d46d989cf03",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.0/SenderWire-0.12.0-arm64-v8a.apk",
-      "sha256": "ae8b7787a9f3998dd0fc940152988a096b1a9c6105f1b9fdcbb40011e15da736",
-      "sizeBytes": 16883860
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.1/SenderWire-0.12.1-arm64-v8a.apk",
+      "sha256": "803026a613d946f3e0154d00f95d359904337fc0d0aeb7f3a16fd599ef04f956",
+      "sizeBytes": 16900240
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.0/SenderWire-0.12.0-armeabi-v7a.apk",
-      "sha256": "5bb1be7c46c3034fd06ad101993dbf94ff87d05e07da434f475c9257b7670ece",
-      "sizeBytes": 11916840
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.1/SenderWire-0.12.1-armeabi-v7a.apk",
+      "sha256": "dd0e1b99f0bd48b3b339437949b9875143234a5650532ebf27f7ee905f12d704",
+      "sizeBytes": 11933220
     }
   }
 }
