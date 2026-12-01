@@ -1,21 +1,21 @@
 {
-  "versionCode": 33,
-  "versionName": "0.11.8",
-  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.8/SenderWire-0.11.8.apk",
-  "notes": "SenderWire 0.11.8\nVoice and video calls are now end-to-end encrypted, like your chats: each call gets its own key that only you and the person you're calling can open, and nobody in between, including SenderWire, can listen in. The call screen shows \"End-to-end encrypted\". Both of you need this version (or the website) to call each other.",
+  "versionCode": 34,
+  "versionName": "0.12.0",
+  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.0/SenderWire-0.12.0.apk",
+  "notes": "SenderWire 0.12.0\n\nPeople\n- Mute someone from their profile menu: their entries leave your feeds, they are not told, and you can undo it in Settings > Privacy and safety > Muted accounts.\n- Followers and following lists show who already follows you (\"Follows you\"), and on your own followers list you can remove a follower.\n- \"People you may know\" on Explore: people your follows also follow, with a dismiss button.\n\nWriting and privacy\n- Open to the web: a per-entry switch in the writing screen that lets search engines and AI assistants read that one entry. It is off for every new entry and never available for Only me entries.\n- Settings > Writing and reading: start new entries as Only me, choose the reading text size, and clear unsent drafts from this phone.\n\nAura\n- Copy an answer or ask it again, animated typing dots, journal-style starter ideas and a model picker that explains Lite and Pro.\n- If Aura can't answer, your question now comes back into the box instead of a made-up error reply being saved into the chat.\n- \"Clear\" is now \"New chat\" and asks first.\n\nFixes\n- Initials no longer cut an emoji in half.",
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-11-29T13:31:41Z",
-  "sha256": "f511d8b12e2a9ccc43ab6e35d48c3104a3baa4638205e2b5fc075e7edefbafd6",
+  "publishedAt": "2026-12-01T14:11:32Z",
+  "sha256": "506046432e157ba628f965284831b1fb47e5b939d4e70f6860a7aa30ee394c0d",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.8/SenderWire-0.11.8-arm64-v8a.apk",
-      "sha256": "9af024ae8c5a89cd8c4c66f55829ab4e1d0028da0961755b2abcc04810539954",
-      "sizeBytes": 18653272
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.0/SenderWire-0.12.0-arm64-v8a.apk",
+      "sha256": "ae8b7787a9f3998dd0fc940152988a096b1a9c6105f1b9fdcbb40011e15da736",
+      "sizeBytes": 16883860
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.11.8/SenderWire-0.11.8-armeabi-v7a.apk",
-      "sha256": "c5f917e997a2a3a8cf0cc91175a6181e1707d4a1bcbff3422cd90d3011d804c1",
-      "sizeBytes": 13686252
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.0/SenderWire-0.12.0-armeabi-v7a.apk",
+      "sha256": "5bb1be7c46c3034fd06ad101993dbf94ff87d05e07da434f475c9257b7670ece",
+      "sizeBytes": 11916840
     }
   }
 }
