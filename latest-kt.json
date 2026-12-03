@@ -1,21 +1,21 @@
 {
-  "versionCode": 36,
-  "versionName": "0.12.2",
-  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.2/SenderWire-0.12.2.apk",
-  "notes": "SenderWire 0.12.2\n\nChats\n- Wallpaper for both of you: pick a design and choose \"For me and {Name}\" (or \"everyone\" in a group) so the other person sees it too, or keep it to yourself in this chat or in all your chats. Photos stay on your phone. You see a note when the other person changes it.\n- Sending a message is smoother: the screen no longer jumps or flickers when a message goes out.\n\nUpdates\n- A notification tells you when a new version is ready. Tap it to update. Turn it off in Settings > Notifications > App updates.",
+  "versionCode": 37,
+  "versionName": "0.12.3",
+  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.3/SenderWire-0.12.3.apk",
+  "notes": "SenderWire 0.12.3\n\nWriting\n- Format as you write: headings, sub-headings and topics, bullet points, bold, highlight and underline, from a quiet row above the keyboard.\n- Add several photos at once, new entries and edited ones, and place them with each sub-topic. The first photo is still the cover unless you place it in the text.\n\nReading\n- Entries show headings, lists and highlights, and photos sit where the writer put them.\n- Listen: have an entry read aloud, with pause and speed.\n\nAura\n- \"Summarize a PDF or notes\": pick a file and get a short summary.",
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-12-01T19:35:23Z",
-  "sha256": "44991259ed3817749c3fbda09bce6d6082e0353fe0029553b47f20aeebc8dadd",
+  "publishedAt": "2026-12-03T14:20:43Z",
+  "sha256": "129e0a7d8e17eb93147d31a6421704478cdf32e430017f7bb8c802ee0880bde3",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.2/SenderWire-0.12.2-arm64-v8a.apk",
-      "sha256": "493b28ac644e287cf30ce4c66755289bdff72d61a84e74bf2f05c0863d535925",
-      "sizeBytes": 16988775
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.3/SenderWire-0.12.3-arm64-v8a.apk",
+      "sha256": "9896e53e39fcf993424bfb1a1a6fe14ce4a9eab854d8719ba89b3763faa5a145",
+      "sizeBytes": 17021567
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.2/SenderWire-0.12.2-armeabi-v7a.apk",
-      "sha256": "598f503558ae747e4f2feef8f455880f8b143a1fb9ed205c3b32da16e358145a",
-      "sizeBytes": 12021755
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.3/SenderWire-0.12.3-armeabi-v7a.apk",
+      "sha256": "87da5a378e77c1e88d6bf9fe548f4bd9ad7b2ada8aed453a2209dff386cfb0b4",
+      "sizeBytes": 12054547
     }
   }
 }
