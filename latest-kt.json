@@ -1,21 +1,21 @@
 {
-  "versionCode": 39,
-  "versionName": "0.12.5",
-  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.5/SenderWire-0.12.5.apk",
-  "notes": "1SenderWire 0.12.5\n\nReplies\n- Long threads load more replies as you go.\n- Delete a reply (yours, or any reply on your entry), copy it, or report it, from the small menu on each reply.\n\nNotifications\n- \"Show older\" loads earlier items, and the unread count is always correct.\n- Tapping a reply notification opens the entry and takes you to that reply.\n\nGroups\n- The group's creator can add people, remove people and rename the group. Anyone can leave. New members can't read earlier messages.\n- Searches, call history and first-run polish throughout.",
+  "versionCode": 40,
+  "versionName": "0.12.6",
+  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.6/SenderWire-0.12.6.apk",
+  "notes": "SenderWire 0.12.6\n\nShare\n- Share as an image: your last 10 weeks as a colour grid, a weekly recap, On this day, today's prompt, or an entry, in Post or Story size with a senderwire.com mark. Cards never show text from \"Only me\" entries.\n\nSign in\n- A calmer first screen: \"A journal you can share, calm by design.\"",
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-12-03T18:56:33Z",
-  "sha256": "5e4aa0f6ca1f9f1a97762d8a2219439ea5f01e061dce8bc4f85f7ce848509dc0",
+  "publishedAt": "2026-12-04T15:59:21Z",
+  "sha256": "2688712d892cf8a2f2040cf1e5db1f987781c5737744e001738a3845dd770b92",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.5/SenderWire-0.12.5-arm64-v8a.apk",
-      "sha256": "d272565e681ce279d0ed011bcbb9ef5bce7f381937efd16080d4fb639041caca",
-      "sizeBytes": 17344393
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.6/SenderWire-0.12.6-arm64-v8a.apk",
+      "sha256": "fa398213868b263a34616f9588a5bc30770c9f447984bef63d2e9946580b3625",
+      "sizeBytes": 17377197
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.5/SenderWire-0.12.5-armeabi-v7a.apk",
-      "sha256": "adad306cee9080dff77bfd146117f67fff3806b5b5b3d13e3fa5250474eb93f8",
-      "sizeBytes": 12377373
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.6/SenderWire-0.12.6-armeabi-v7a.apk",
+      "sha256": "034530b0b8db45b79e895c7a7ba168df31a1a25286d9e2d69cdaa8323f9f4cbd",
+      "sizeBytes": 12410177
     }
   }
 }
