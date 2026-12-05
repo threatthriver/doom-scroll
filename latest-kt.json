@@ -1,21 +1,21 @@
 {
-  "versionCode": 42,
-  "versionName": "0.12.8",
-  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.8/SenderWire-0.12.8.apk",
-  "notes": "Video calls no longer flicker. The picture used to flash whenever the connection changed the video quality; it now stays steady.\n\nCalls look and feel more like you'd expect:\n- Drag your own picture to any corner. Tap it to swap it with the other person's.\n- During a video call the buttons fade away after a few seconds so they don't cover the picture. Tap the screen to bring them back.\n- Can't pick up? Tap Message on an incoming call to decline it and send a quick reply.\n- Voice calls show the other person's photo, softly blurred, behind them.",
+  "versionCode": 43,
+  "versionName": "0.13.0",
+  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.0/SenderWire-0.13.0.apk",
+  "notes": "SenderWire, reimagined.\n\nHome is now Ask. Type or say what you want to see, and Aura searches the web, reads the best pages and answers with its sources. Tap a number to open the page it came from, and tap a follow-up to keep going.\n\nThe bottom bar has three buttons: Home, New post and Messages. Your journal, Explore, notifications, saved entries, profile and past searches are in the menu at the top left.\n\nYour searches are kept only on this phone. A short intro shows you around the first time you open this version.",
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-12-05T17:16:02Z",
-  "sha256": "21d32b8fe6777ccbdf163290418591408e44c6028e46c42898290a9790cf812c",
+  "publishedAt": "2026-12-05T19:35:40Z",
+  "sha256": "ce8d4eba19a3dc64da57bb64440f18464c68c61608f73e500965da641d9e4760",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.8/SenderWire-0.12.8-arm64-v8a.apk",
-      "sha256": "90e27ecb19b6ba8c6c86b9b63a248c5e52f9ef98564be6edab649c6b9f7646b1",
-      "sizeBytes": 17377197
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.0/SenderWire-0.13.0-arm64-v8a.apk",
+      "sha256": "0e972b45a2a899ec8238217a938077341bcc832e4bf5eb9dc429d9ce3ae96228",
+      "sizeBytes": 17455581
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.12.8/SenderWire-0.12.8-armeabi-v7a.apk",
-      "sha256": "2997f980ce1d23e4172569f80e5fdb954d2e14e92bccc6457eed5ea722c652de",
-      "sizeBytes": 12410177
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.0/SenderWire-0.13.0-armeabi-v7a.apk",
+      "sha256": "7eaae02396cb792ec7f51203e4e66155522fd5c0ccddfdc37c7a640ad8d7d935",
+      "sizeBytes": 12488561
     }
   }
 }
