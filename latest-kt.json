@@ -1,21 +1,21 @@
 {
-  "versionCode": 45,
-  "versionName": "0.13.2",
-  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.2/SenderWire-0.13.2.apk",
-  "notes": "Two grey ticks: you can now see when a message reached the other person's phone, before they read it. One grey tick means sent, two grey ticks delivered, two blue ticks seen. Message info shows when each happened.\n\nWallpapers everywhere: 13 new photo wallpapers, and the dots, grid, rings and other patterns from the website. Any wallpaper can be shared with the person you're chatting with, and your choices now follow you to the website and your other phones.",
+  "versionCode": 46,
+  "versionName": "0.13.3",
+  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.3/SenderWire-0.13.3.apk",
+  "notes": "Memories: Home now shows what you wrote on this day a month, six months or years ago. Tap one to read it again, or hide them for the day.\n\nYour week: on Sundays and Mondays, a short recap of your last 7 days (how many days you wrote, how many words, your most common mood and your streak).\n\nWant a gentle reminder? Turn on \"Memories in the morning\" in Settings, under Notifications. It's off unless you switch it on, and it only appears on days you have a memory.",
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-12-06T17:23:32Z",
-  "sha256": "2a0bb94950c190d023959711d132f5021810ff7280e6e48ac2b689d3a6c6c87d",
+  "publishedAt": "2026-12-06T18:33:37Z",
+  "sha256": "b3d1c82eab3cbe66dde20b78ab46915df1553ef406eedeaf1e22b0bb22e70520",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.2/SenderWire-0.13.2-arm64-v8a.apk",
-      "sha256": "5270ff0fb828ce3faccd0fcdd09e6331cd22132a12710bc57b50dd6ae91539c6",
-      "sizeBytes": 17393581
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.3/SenderWire-0.13.3-arm64-v8a.apk",
+      "sha256": "208fbca3cacdb33d21922bab8dbee0cda1b2d2942e921bb55e275123448bfd3d",
+      "sizeBytes": 17442733
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.2/SenderWire-0.13.2-armeabi-v7a.apk",
-      "sha256": "d59fe15029cbda1c5cfb61b165f5ff72f55ec8ffcd2add582bdd25bf483fc976",
-      "sizeBytes": 12426561
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.3/SenderWire-0.13.3-armeabi-v7a.apk",
+      "sha256": "5a0d692dbcca4776b759b864886f8f052386581a534c12b48d17a8afe8966c3e",
+      "sizeBytes": 12475713
     }
   }
 }
