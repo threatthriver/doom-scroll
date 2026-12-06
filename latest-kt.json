@@ -1,20 +1,20 @@
 {
-  "versionCode": 46,
-  "versionName": "0.13.3",
-  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.3/SenderWire-0.13.3.apk",
-  "notes": "Memories: Home now shows what you wrote on this day a month, six months or years ago. Tap one to read it again, or hide them for the day.\n\nYour week: on Sundays and Mondays, a short recap of your last 7 days (how many days you wrote, how many words, your most common mood and your streak).\n\nWant a gentle reminder? Turn on \"Memories in the morning\" in Settings, under Notifications. It's off unless you switch it on, and it only appears on days you have a memory.",
+  "versionCode": 47,
+  "versionName": "0.13.4",
+  "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.4/SenderWire-0.13.4.apk",
+  "notes": "SenderWire 0.13.4\n\nChat\n- New chat look: warm brown bubbles for your messages, charcoal for theirs, an orange mic button, reactions under the bubble corner, and emoji-only messages inside their bubble.\n- Messages you send and receive now slide up into place, and the chat glides to them instead of jumping.\n- The \"typing\" dots move in one soft wave inside a bubble that matches the other person's messages.\n\nCalls\n- Video calls send up to 1080p at 30 fps on a good connection and step down to 720p or 360p when the link weakens, keeping motion smooth.\n- Your voice gets priority over the picture when the connection is short of room, so sound breaks up less.\n- Wi-Fi stays in low-latency mode during a call.\n- Soft rings around the photo while a call rings, a short vibration when the other person picks up, and the weak-connection notice fades in and out.\n\nFaster\n- Sending messages, push notifications and loading chat photos are quicker (server connections are kept open).",
   "minSupportedVersionCode": 1,
-  "publishedAt": "2026-12-06T18:33:37Z",
-  "sha256": "b3d1c82eab3cbe66dde20b78ab46915df1553ef406eedeaf1e22b0bb22e70520",
+  "publishedAt": "2026-12-06T20:08:27Z",
+  "sha256": "73d001106acc9dadbc36098e96cd45a5d17d3097723edb5981d8a53a6f96f1b9",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.3/SenderWire-0.13.3-arm64-v8a.apk",
-      "sha256": "208fbca3cacdb33d21922bab8dbee0cda1b2d2942e921bb55e275123448bfd3d",
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.4/SenderWire-0.13.4-arm64-v8a.apk",
+      "sha256": "a820d3983886098714ccf89670e40a5657cc56ecdaf7c42bed2b390d2867974f",
       "sizeBytes": 17442733
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.3/SenderWire-0.13.3-armeabi-v7a.apk",
-      "sha256": "5a0d692dbcca4776b759b864886f8f052386581a534c12b48d17a8afe8966c3e",
+      "apkUrl": "https://github.com/threatthriver/doom-scroll/releases/download/kt-v0.13.4/SenderWire-0.13.4-armeabi-v7a.apk",
+      "sha256": "c595b0f4f43f3bbab66d99310329199f2c2699a5ac51e23ee6a07abf644cfc46",
       "sizeBytes": 12475713
     }
   }
